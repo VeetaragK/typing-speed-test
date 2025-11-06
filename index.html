@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Typing Speed Test</h1>
+        
+        <div class="info-box">
+            <div class="info-item">
+                <span class="label">Time:</span>
+                <span id="timer" class="value">60s</span>
+            </div>
+            <div class="info-item">
+                <span class="label">WPM:</span>
+                <span id="wpm" class="value">0</span>
+            </div>
+            <div class="info-item">
+                <span class="label">Accuracy:</span>
+                <span id="accuracy" class="value">100%</span>
+            </div>
+        </div>
+
+        <div class="text-display" id="textDisplay"></div>
+
+        <textarea 
+            id="inputArea" 
+            class="input-area" 
+            placeholder="Click here and start typing..."
+            disabled
+        ></textarea>
+
+        <div class="button-container">
+            <button id="startBtn" class="btn btn-primary">Start Test</button>
+            <button id="endBtn" class="btn btn-warning hidden">End Test</button>
+            <button id="resetBtn" class="btn btn-secondary">Reset</button>
+        </div>
+
+        <div id="results" class="results hidden">
+            <h2>🎉 Test Complete!</h2>
+            <div class="results-grid">
+                <div class="result-card">
+                    <div class="result-label">Typing Speed</div>
+                    <div class="result-value" id="finalWpm">0 WPM</div>
+                </div>
+                <div class="result-card">
+                    <div class="result-label">Accuracy</div>
+                    <div class="result-value" id="finalAccuracy">0%</div>
+                </div>
+                <div class="result-card">
+                    <div class="result-label">Time Taken</div>
+                    <div class="result-value" id="timeTaken">0s</div>
+                </div>
+                <div class="result-card">
+                    <div class="result-label">Correct Characters</div>
+                    <div class="result-value" id="correctChars">0</div>
+                </div>
+                <div class="result-card">
+                    <div class="result-label">Total Characters</div>
+                    <div class="result-value" id="totalChars">0</div>
+                </div>
+                <div class="result-card">
+                    <div class="result-label">Errors</div>
+                    <div class="result-value" id="errorCount">0</div>
+                </div>
+            </div>
+            <button id="tryAgainBtn" class="btn btn-primary">Try Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
